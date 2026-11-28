@@ -1,0 +1,21 @@
+{
+  "name": "lever-jobs-search",
+  "version": "1.0.0",
+  "description": "Search 2,300+ companies hiring on Lever in one run: job titles, salary ranges with pay period, locations, remote work and posting dates. No login or key.",
+  "mcpServers": {
+    "lever-jobs-search": {
+      "httpUrl": "https://mcp.apify.com?tools=anshumanatrey/lever-jobs-search",
+      "headers": {
+        "Authorization": "Bearer ${APIFY_TOKEN}"
+      }
+    }
+  },
+  "settings": [
+    {
+      "name": "Apify API token",
+      "envVar": "APIFY_TOKEN",
+      "sensitive": true,
+      "description": "From Apify Console, Settings, API & Integrations. Runs bill to this account."
+    }
+  ]
+}
