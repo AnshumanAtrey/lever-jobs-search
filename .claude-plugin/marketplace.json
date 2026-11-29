@@ -1,0 +1,14 @@
+{
+  "name": "lever-jobs-search",
+  "owner": {
+    "name": "Anshuman Atrey",
+    "url": "https://apify.com/anshumanatrey"
+  },
+  "plugins": [
+    {
+      "name": "lever-jobs-search",
+      "source": "./",
+      "description": "Search 2,300+ companies hiring on Lever in one run: job titles, salary ranges with pay period, locations, remote work and posting dates. No login or key."
+    }
+  ]
+}
